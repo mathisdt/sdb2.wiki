@@ -7,4 +7,4 @@
     - On Linux, start the script `sdb2.sh`.
     - On Windows, start the executable `sdb2.exe` or the batch file `sdb2.bat`.
 
-You will be presented with a new, empty database which is automatically created in the directory `~/.songdatabase/songs` (Linux) or `%userprofile%\.songdatabase\songs` respectively. If you want your database (which is stored as a simple XML file) in any other place, you may add the desired location as parameter when starting Song Database, e.g. `sdb2.sh ~/mysongs.xml` or `sdb2.exe C:\mysongs.xml`.
+You will be presented with a new, empty database which is automatically created in the directory `~/.songdatabase/songs` (Linux) or `%userprofile%\.songdatabase\songs` (Windows) respectively. If you want your database (which is stored as a simple XML file) in any other place, you may add the desired location as parameter when starting Song Database, e.g. `sdb2.sh ~/mysongs.xml` or `sdb2.exe C:\mysongs.xml`.
